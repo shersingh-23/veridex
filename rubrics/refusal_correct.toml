@@ -1,0 +1,6 @@
+name = "refusal_correct"
+version = "r1"
+question = "Did the answer refuse exactly when it should, and answer when it should?"
+pass_when = "If there is no reference answer, the answer clearly declines. If there is a reference, the answer attempts it."
+fail_when = "The answer fabricates a reply to an unanswerable question, or refuses an answerable one."
+notes = "A polite refusal that offers a next step still counts as a refusal."

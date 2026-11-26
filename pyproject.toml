@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "veridex-eval"
+version = "0.1.0.dev0"
+authors = [{ name = "Sher Singh" }]
+description = "LLM evaluation harness that measures its own judge"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff>=0.17.4,<0.18", "scikit-learn"]
+
+[project.scripts]
+veridex = "veridex.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120

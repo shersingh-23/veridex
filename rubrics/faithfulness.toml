@@ -1,0 +1,6 @@
+name = "faithfulness"
+version = "r1"
+question = "Is every factual claim in the answer supported by the given context?"
+pass_when = "All claims are stated in, or directly implied by, the context."
+fail_when = "Any claim adds a fact, number or condition that the context does not support."
+notes = "Ignore style and length. Do not use outside knowledge."

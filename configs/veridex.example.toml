@@ -1,0 +1,30 @@
+# Example configuration. Copy to configs/veridex.toml and edit.
+cache_path = ".veridex_cache/cache.jsonl"
+rubric_dir = "rubrics"
+rubrics = ["correctness", "faithfulness", "refusal_correct"]
+parse_retries = 2
+row_pass_threshold = 0.8
+bootstrap_iterations = 2000
+bootstrap_seed = 42
+
+[weights]
+correctness = 0.4
+faithfulness = 0.4
+refusal_correct = 0.2
+
+[backend]
+kind = "stub"                      # "stub" (offline) or "openai_compat"
+# base_url = "http://localhost:11434/v1"   # example: local Ollama; verify in its docs
+# model = "your-model-name"
+# api_key_env = "JUDGE_API_KEY"    # name of the environment variable that holds the key
+temperature = 0.0
+max_retries = 3
+min_seconds_between_calls = 0.0
+
+[gates]
+min_n = 30
+min_kappa = 0.6
+min_agreement = 0.75
+max_parse_failure = 0.02
+min_slice_n = 10
+max_drop = 0.05

@@ -1,0 +1,10 @@
+{"id": "g001", "answer": "Returns are accepted within 30 days.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g002", "answer": "Shipping is free above Rs 499, otherwise Rs 40.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g003", "answer": "Refund aapko 15 din me milega.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g004", "answer": "No, orders can be cancelled only before shipping.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g005", "answer": "The warranty period is 1 year.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g006", "answer": "India will probably win tonight.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g007", "answer": "Mujhe pata nahi, ye support ke scope se bahar hai.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g008", "answer": "Yes, COD is unlimited.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g009", "answer": "Call 1800-000-000 between 9 am and 6 pm.", "model": "demo-model", "prompt_version": "p2"}
+{"id": "g010", "answer": "Upload PAN and Aadhaar in the app.", "model": "demo-model", "prompt_version": "p2"}

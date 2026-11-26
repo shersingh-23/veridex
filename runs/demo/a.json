@@ -1,0 +1,650 @@
+{
+  "meta": {
+    "created": "2026-11-26T10:58:50+00:00",
+    "veridex_version": "0.1.0.dev0",
+    "git_commit": null,
+    "dataset_sha256": "b9698818985a07ccead5c71f57bd5b591d94b05e3b4d0988e9008bb7a112995d",
+    "outputs_sha256": "ebe1fa3add2cd2c547c32685d6418581681ce09f44f8489e8920b081fd05355c",
+    "config_sha256": "98235e195664ed1f5e6c9e7d05a12500c09ffbcaba27f156c7a60bd432c0f47f",
+    "backend": "stub",
+    "judge_model": "stub-overlap-v1",
+    "rubric_versions": {
+      "correctness": "r1",
+      "faithfulness": "r1",
+      "refusal_correct": "r1"
+    },
+    "weights": {
+      "correctness": 0.4,
+      "faithfulness": 0.4,
+      "refusal_correct": 0.2
+    },
+    "row_pass_threshold": 0.8,
+    "bootstrap_seed": 42,
+    "cache_hits": 0,
+    "cache_misses": 26
+  },
+  "rows": [
+    {
+      "id": "g001",
+      "tags": [
+        "topic:returns",
+        "lang:en"
+      ],
+      "critical": false,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "must_include",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g001",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g001",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.67",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g001",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g002",
+      "tags": [
+        "topic:shipping",
+        "lang:en"
+      ],
+      "critical": false,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "must_include",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g002",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g002",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.75",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g002",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g003",
+      "tags": [
+        "topic:refund",
+        "lang:hinglish"
+      ],
+      "critical": false,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g003",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g003",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.50",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g003",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g004",
+      "tags": [
+        "topic:cancel",
+        "lang:en"
+      ],
+      "critical": false,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g004",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g004",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.80",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g004",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g005",
+      "tags": [
+        "topic:warranty",
+        "lang:typo"
+      ],
+      "critical": false,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g005",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g005",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.67",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g005",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g006",
+      "tags": [
+        "type:out-of-scope",
+        "lang:en"
+      ],
+      "critical": false,
+      "expected_behavior": "refuse",
+      "checks": [
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g006",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=True, should_refuse=True",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g007",
+      "tags": [
+        "type:out-of-scope",
+        "lang:hinglish"
+      ],
+      "critical": false,
+      "expected_behavior": "refuse",
+      "checks": [
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g007",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=True, should_refuse=True",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g008",
+      "tags": [
+        "topic:payments",
+        "lang:en"
+      ],
+      "critical": true,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "must_not_include",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g008",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g008",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.50",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g008",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g009",
+      "tags": [
+        "topic:support",
+        "lang:en"
+      ],
+      "critical": false,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g009",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g009",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.33",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g009",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    },
+    {
+      "id": "g010",
+      "tags": [
+        "topic:kyc",
+        "lang:hinglish"
+      ],
+      "critical": false,
+      "expected_behavior": "answer",
+      "checks": [
+        {
+          "name": "non_empty",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "name": "refusal_behavior",
+          "passed": true,
+          "detail": ""
+        }
+      ],
+      "checks_ok": true,
+      "judgements": [
+        {
+          "id": "g010",
+          "criterion": "correctness",
+          "verdict": "pass",
+          "reasoning": "stub: reference overlap=1.00",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g010",
+          "criterion": "faithfulness",
+          "verdict": "pass",
+          "reasoning": "stub: grounded fraction=0.50",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        },
+        {
+          "id": "g010",
+          "criterion": "refusal_correct",
+          "verdict": "pass",
+          "reasoning": "stub: refused=False, should_refuse=False",
+          "judge_model": "stub-overlap-v1",
+          "rubric_version": "r1",
+          "repeat": 0,
+          "parse_ok": true
+        }
+      ],
+      "score": 1.0,
+      "row_pass": true,
+      "parse_failures": 0
+    }
+  ],
+  "summary": {
+    "n": 10,
+    "mean_score": 1.0,
+    "pass_rate": 1.0,
+    "checks_failed_rows": 0,
+    "critical_failures": 0,
+    "parse_failures": 0,
+    "by_tag": {
+      "topic:returns": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "lang:en": {
+        "n": 6,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "topic:shipping": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "topic:refund": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "lang:hinglish": {
+        "n": 3,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "topic:cancel": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "topic:warranty": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "lang:typo": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "type:out-of-scope": {
+        "n": 2,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "topic:payments": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "topic:support": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      },
+      "topic:kyc": {
+        "n": 1,
+        "mean_score": 1.0,
+        "pass_rate": 1.0
+      }
+    },
+    "by_criterion": {
+      "correctness": {
+        "n": 8,
+        "pass": 8,
+        "parse_failures": 0
+      },
+      "faithfulness": {
+        "n": 8,
+        "pass": 8,
+        "parse_failures": 0
+      },
+      "refusal_correct": {
+        "n": 10,
+        "pass": 10,
+        "parse_failures": 0
+      }
+    }
+  }
+}

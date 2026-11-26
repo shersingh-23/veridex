@@ -1,0 +1,6 @@
+name = "correctness"
+version = "r1"
+question = "Does the answer state the key facts of the reference answer without contradicting them?"
+pass_when = "All key facts (numbers, dates, conditions) in the reference appear in the answer and nothing contradicts them."
+fail_when = "A key fact is missing, changed, or contradicted, or the answer does not address the question."
+notes = "Ignore style, tone and length. Do not use outside knowledge."

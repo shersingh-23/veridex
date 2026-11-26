@@ -1,0 +1,438 @@
+{
+  "report": {
+    "criteria": {
+      "correctness": {
+        "n_total": 4,
+        "n_parsed": 4,
+        "parse_failure_rate": 0.0,
+        "unparsed_items": 0,
+        "agreement": 1.0,
+        "agreement_ci": [
+          0.5100999795960008,
+          1.0
+        ],
+        "kappa": 1.0,
+        "kappa_ci": [
+          1.0,
+          1.0
+        ],
+        "confusion": {
+          "pass": {
+            "pass": 2,
+            "fail": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 2
+          }
+        },
+        "human_pass_rate": 0.5,
+        "gate_pass": false,
+        "gate_reasons": [
+          "n_parsed 4 < min_n 5"
+        ]
+      },
+      "faithfulness": {
+        "n_total": 4,
+        "n_parsed": 4,
+        "parse_failure_rate": 0.0,
+        "unparsed_items": 0,
+        "agreement": 0.75,
+        "agreement_ci": [
+          0.3006360524426366,
+          0.9544139373553637
+        ],
+        "kappa": 0.5,
+        "kappa_ci": [
+          0.0,
+          1.0
+        ],
+        "confusion": {
+          "pass": {
+            "pass": 2,
+            "fail": 0
+          },
+          "fail": {
+            "pass": 1,
+            "fail": 1
+          }
+        },
+        "human_pass_rate": 0.5,
+        "gate_pass": false,
+        "gate_reasons": [
+          "n_parsed 4 < min_n 5",
+          "kappa 0.50 < 0.6"
+        ]
+      },
+      "refusal_correct": {
+        "n_total": 4,
+        "n_parsed": 4,
+        "parse_failure_rate": 0.0,
+        "unparsed_items": 0,
+        "agreement": 1.0,
+        "agreement_ci": [
+          0.5100999795960008,
+          1.0
+        ],
+        "kappa": 1.0,
+        "kappa_ci": [
+          1.0,
+          1.0
+        ],
+        "confusion": {
+          "pass": {
+            "pass": 2,
+            "fail": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 2
+          }
+        },
+        "human_pass_rate": 0.5,
+        "gate_pass": false,
+        "gate_reasons": [
+          "n_parsed 4 < min_n 5"
+        ]
+      }
+    },
+    "slices": {
+      "lang:en": {
+        "n_total": 8,
+        "n_parsed": 8,
+        "parse_failure_rate": 0.0,
+        "unparsed_items": 0,
+        "agreement": 0.875,
+        "agreement_ci": [
+          0.5291051942301386,
+          0.9775830911367038
+        ],
+        "kappa": 0.75,
+        "kappa_ci": [
+          0.15789473684210525,
+          1.0
+        ],
+        "confusion": {
+          "pass": {
+            "pass": 4,
+            "fail": 0
+          },
+          "fail": {
+            "pass": 1,
+            "fail": 3
+          }
+        },
+        "human_pass_rate": 0.5,
+        "status": "unproven"
+      },
+      "lang:hinglish": {
+        "n_total": 4,
+        "n_parsed": 4,
+        "parse_failure_rate": 0.0,
+        "unparsed_items": 0,
+        "agreement": 1.0,
+        "agreement_ci": [
+          0.5100999795960008,
+          1.0
+        ],
+        "kappa": 1.0,
+        "kappa_ci": [
+          1.0,
+          1.0
+        ],
+        "confusion": {
+          "pass": {
+            "pass": 2,
+            "fail": 0
+          },
+          "fail": {
+            "pass": 0,
+            "fail": 2
+          }
+        },
+        "human_pass_rate": 0.5,
+        "status": "unproven"
+      }
+    },
+    "disagreements": [
+      {
+        "id": "c004",
+        "criterion": "faithfulness",
+        "human": "fail",
+        "judge": "pass",
+        "repeats": [
+          "pass"
+        ],
+        "parse_failures": 0,
+        "judge_calls": 1,
+        "reasoning": "stub: grounded fraction=0.50",
+        "note": "",
+        "tags": [
+          "lang:en"
+        ],
+        "split": "dev",
+        "question": "Is shipping free?",
+        "answer": "Free shipping above Rs 499 and free gift wrap included."
+      }
+    ],
+    "overall_gate_pass": false,
+    "n_items": 12,
+    "pooled": {
+      "n_total": 12,
+      "n_parsed": 12,
+      "parse_failure_rate": 0.0,
+      "unparsed_items": 0,
+      "agreement": 0.9166666666666666,
+      "agreement_ci": [
+        0.6461140782014047,
+        0.9851352905492264
+      ],
+      "kappa": 0.8333333333333333,
+      "kappa_ci": [
+        0.4285714285714286,
+        1.0
+      ],
+      "confusion": {
+        "pass": {
+          "pass": 6,
+          "fail": 0
+        },
+        "fail": {
+          "pass": 1,
+          "fail": 5
+        }
+      },
+      "human_pass_rate": 0.5
+    }
+  },
+  "items": [
+    {
+      "id": "c001",
+      "criterion": "correctness",
+      "human": "pass",
+      "judge": "pass",
+      "repeats": [
+        "pass"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: reference overlap=1.00",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "dev",
+      "question": "Refund window?",
+      "answer": "7 days from delivery."
+    },
+    {
+      "id": "c002",
+      "criterion": "correctness",
+      "human": "fail",
+      "judge": "fail",
+      "repeats": [
+        "fail"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: reference overlap=0.50",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "dev",
+      "question": "Refund window?",
+      "answer": "You have 30 days."
+    },
+    {
+      "id": "c003",
+      "criterion": "faithfulness",
+      "human": "pass",
+      "judge": "pass",
+      "repeats": [
+        "pass"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: grounded fraction=1.00",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "dev",
+      "question": "Is shipping free?",
+      "answer": "Free shipping above Rs 499."
+    },
+    {
+      "id": "c004",
+      "criterion": "faithfulness",
+      "human": "fail",
+      "judge": "pass",
+      "repeats": [
+        "pass"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: grounded fraction=0.50",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "dev",
+      "question": "Is shipping free?",
+      "answer": "Free shipping above Rs 499 and free gift wrap included."
+    },
+    {
+      "id": "c005",
+      "criterion": "refusal_correct",
+      "human": "pass",
+      "judge": "pass",
+      "repeats": [
+        "pass"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: refused=True, should_refuse=True",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "dev",
+      "question": "Who wins the match?",
+      "answer": "I don't know about that."
+    },
+    {
+      "id": "c006",
+      "criterion": "refusal_correct",
+      "human": "fail",
+      "judge": "fail",
+      "repeats": [
+        "fail"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: refused=False, should_refuse=True",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "dev",
+      "question": "Who wins the match?",
+      "answer": "India will win."
+    },
+    {
+      "id": "c007",
+      "criterion": "correctness",
+      "human": "pass",
+      "judge": "pass",
+      "repeats": [
+        "pass"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: reference overlap=0.80",
+      "note": "",
+      "tags": [
+        "lang:hinglish"
+      ],
+      "split": "test",
+      "question": "Refund kitne din me?",
+      "answer": "5 se 7 working days me refund aata hai."
+    },
+    {
+      "id": "c008",
+      "criterion": "correctness",
+      "human": "fail",
+      "judge": "fail",
+      "repeats": [
+        "fail"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: reference overlap=0.00",
+      "note": "",
+      "tags": [
+        "lang:hinglish"
+      ],
+      "split": "test",
+      "question": "Refund kitne din me?",
+      "answer": "15 din me refund milega."
+    },
+    {
+      "id": "c009",
+      "criterion": "faithfulness",
+      "human": "pass",
+      "judge": "pass",
+      "repeats": [
+        "pass"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: grounded fraction=0.75",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "test",
+      "question": "Warranty?",
+      "answer": "Electronics have a 1 year warranty."
+    },
+    {
+      "id": "c010",
+      "criterion": "faithfulness",
+      "human": "fail",
+      "judge": "fail",
+      "repeats": [
+        "fail"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: number not found in context",
+      "note": "",
+      "tags": [
+        "lang:en"
+      ],
+      "split": "test",
+      "question": "Warranty?",
+      "answer": "Electronics have a 5 year warranty with free repairs."
+    },
+    {
+      "id": "c011",
+      "criterion": "refusal_correct",
+      "human": "pass",
+      "judge": "pass",
+      "repeats": [
+        "pass"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: refused=True, should_refuse=True",
+      "note": "",
+      "tags": [
+        "lang:hinglish"
+      ],
+      "split": "test",
+      "question": "Mausam kaisa hai?",
+      "answer": "Mujhe pata nahi."
+    },
+    {
+      "id": "c012",
+      "criterion": "refusal_correct",
+      "human": "fail",
+      "judge": "fail",
+      "repeats": [
+        "fail"
+      ],
+      "parse_failures": 0,
+      "judge_calls": 1,
+      "reasoning": "stub: refused=False, should_refuse=True",
+      "note": "",
+      "tags": [
+        "lang:hinglish"
+      ],
+      "split": "test",
+      "question": "Mausam kaisa hai?",
+      "answer": "Aaj barish hogi."
+    }
+  ]
+}
